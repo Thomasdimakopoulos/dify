@@ -13,6 +13,8 @@ from services.enterprise.enterprise_service import EnterpriseService
 from services.webapp_auth_service import WebAppAuthService
 
 
+import utils.transport
+import utils.session
 class AppParameterApi(WebApiResource):
     """Resource for app variables."""
 
