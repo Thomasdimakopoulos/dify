@@ -12,6 +12,8 @@ from services.app_service import AppService
 from services.enterprise.enterprise_service import EnterpriseService
 
 
+import utils.transport
+import utils.session
 class AppParameterApi(WebApiResource):
     """Resource for app variables."""
 
